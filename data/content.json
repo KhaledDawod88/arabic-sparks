@@ -1,0 +1,37 @@
+[
+  {
+    "ar": "الجبر",
+    "translit": "al-jabr",
+    "en": "algebra",
+    "fact": "The word comes from the title of a 9th century book by al-Khwarizmi. Al-jabr means restoring or completing, a move used to solve equations.",
+    "try": "Say it out loud: al-jabr, then algebra."
+  },
+  {
+    "ar": "قهوة",
+    "translit": "qahwa",
+    "en": "coffee",
+    "fact": "English coffee traveled from Arabic qahwa through Turkish and Italian. The sound survived 500 years of travel.",
+    "try": "Order a qahwa and hear the original."
+  },
+  {
+    "ar": "صفر",
+    "translit": "sifr",
+    "en": "zero / cipher",
+    "fact": "Sifr means empty. It gave English both cipher and, by way of Italian, zero. The idea of zero travelled with it.",
+    "try": "Count down from three: tlata, ithnan, wahid, sifr."
+  },
+  {
+    "ar": "سكّر",
+    "translit": "sukkar",
+    "en": "sugar",
+    "fact": "Sukkar passed into Europe through medieval trade and became sugar, zucchero and azucar.",
+    "try": "Hear the s-k-r sound in sukkar and sugar."
+  },
+  {
+    "ar": "٢٨ حرفًا",
+    "translit": "28 huruf",
+    "en": "alphabet size",
+    "fact": "The Arabic alphabet has 28 letters, written right to left, and most letters change shape by position in the word.",
+    "try": "Write your name from right to left."
+  }
+]
